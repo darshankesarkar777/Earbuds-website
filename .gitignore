@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+tools/dec
+tools/*.bin
+tools/mesh.pkl
+.vercel
+.DS_Store
+.env*

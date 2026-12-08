@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ovae One</title>
+<meta name="description" content="Ovae One: wireless earbuds in a matte, pebble-shaped charging case.">
+<meta name="theme-color" content="#090b0e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+ <a class="logo" href="#hero" aria-label="Ovae home"><svg viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 1.5c7.5 0 11.5 3.3 11.5 9.2S20 20.5 13 20.5 1.5 16.6 1.5 10.7 5.500 1.5 13 1.5Z"/><path d="M2 9.500c6 2 16 2 22 0"/></svg>OVAE</a>
+ <div id="links"><a href="#highlights">Highlights</a><a href="#features">Features</a><a href="#technology">Technology</a><a href="#life">In life</a><a href="#specs">Specs</a></div>
+ <div class="right"><a class="pill solid" href="#finish">Choose your finish</a><button id="menu" aria-expanded="false">Menu</button></div>
+</nav>
+<div id="glow"></div>
+<canvas id="c" role="img" aria-label="Interactive 3D model of the Ovae One earbuds and charging case"></canvas>
+<div id="err" hidden>This browser could not start 3D graphics (WebGL 2). The rest of the page still works.</div>
+
+<main>
+<section class="chapter" id="hero" data-k="hero">
+ <div class="head"><span class="eyebrow">Introducing Ovae One</span><h1>Sound, shaped by calm.</h1>
+ <p>Two wireless earbuds in a matte case that sits in your hand like a river stone.</p>
+ <div class="ctas"><a class="pill solid" href="#highlights">Discover Ovae One</a><a class="pill" href="#specs">View specifications</a></div></div>
+ <div id="slot"></div>
+ <div class="hint">Drag to rotate. Tap the lid or an earbud.</div>
+</section>
+
+<section class="band" id="highlights"><div class="wrap">
+ <div><span class="eyebrow">Highlights</span><h2>Small object. Considered whole.</h2></div>
+ <div class="bento">
+  <div class="tile wide"><h3>Listening that lasts the long way round</h3><div class="big"><span class="s">32</span><small>hours with the case</small></div></div>
+  <div class="tile"><h3>Quiet on demand</h3><div class="big"><span class="s">40</span><small>dB reduction</small></div></div>
+  <div class="tile"><h3>One cable</h3><div class="big">USB-C</div></div>
+  <div class="tile"><h3>Pocket scale</h3><div class="big">64<small>mm wide</small></div></div>
+  <div class="tile wide last"><h3>Three matte finishes</h3><div class="dots" id="dots"></div></div>
+  <div class="tile"><h3>Ready for rain</h3><div class="big"><span class="s">IPX4</span></div></div>
+ </div>
+</div></section>
+
+<section class="chapter" data-k="stone"><div class="copy"><span class="eyebrow">Design</span><h2>A pebble, not a box.</h2><p>No flat faces and no hard corners. The matte cream-white shell turns light softly from every angle, with one small indicator on the front.</p></div></section>
+<section class="chapter right" data-k="open"><div class="copy"><span class="eyebrow">The case</span><h2>Opens in one motion.</h2><p>A metal hinge lifts the lid back and out of the way. Each earbud rests in a socket shaped to its own outline.</p></div></section>
+
+<section class="chapter" id="features" data-k="lift"><div class="copy"><span class="eyebrow">Features</span><h2>Lift. Listen.</h2><p>The earbuds rise straight out, marked L and R on the inner stem.</p><dl class="mini"><div><dt>Pairing</dt><dd class="s">On lid open</dd></div><div><dt>Controls</dt><dd class="s">Stem touch</dd></div></dl></div></section>
+<section class="chapter right" data-k="mesh"><div class="copy"><span class="eyebrow">Acoustics</span><h2>Fine mesh, clear path.</h2><p>A honeycomb grille guards the nozzle and the outer vent. The soft silicone tip seals gently around it.</p></div></section>
+<section class="chapter" data-k="contacts"><div class="copy"><span class="eyebrow">Charging</span><h2>Two points of contact.</h2><p>Gold contacts at the foot of each stem meet sprung pins in the case. Put an earbud back and it is charging.</p></div></section>
+<section class="chapter right" data-k="usb"><div class="copy"><span class="eyebrow">Power</span><h2>The port stays out of sight.</h2><p>USB-C sits underneath, so the front and back remain unbroken.</p><dl class="mini"><div><dt>Full charge</dt><dd class="s">80 min</dd></div><div><dt>10 minutes gives</dt><dd class="s">3 hours</dd></div></dl></div></section>
+
+<section class="chapter" id="technology" data-k="tech"><div class="copy"><span class="eyebrow">Technology</span><h2>What the shell holds.</h2><p>The engineering is meant to disappear, so you notice the music and the voice on the other end.</p>
+ <dl class="mini"><div><dt>Driver</dt><dd class="s">11 mm dynamic</dd></div><div><dt>Noise control</dt><dd class="s">Hybrid ANC</dd></div><div><dt>Calls</dt><dd class="s">3 mics per side</dd></div><div><dt>Wireless</dt><dd class="s">Bluetooth 5.4</dd></div></dl></div></section>
+
+<section class="band" id="life"><div class="wrap">
+ <div><span class="eyebrow">In life</span><h2>From first light to last train.</h2></div>
+ <div class="scenes">
+  <figure><canvas width="800" height="1000" data-s="dawn" role="img" aria-label="Earbuds lifted from their case against a sunrise over hills"></canvas><figcaption><h3>Out early</h3><p>The first kilometre, before the streets wake.</p></figcaption></figure>
+  <figure><canvas width="800" height="1000" data-s="desk" role="img" aria-label="Open charging case on a desk in window light"></canvas><figcaption><h3>Deep work</h3><p>Open the lid, close out the room.</p></figcaption></figure>
+  <figure><canvas width="800" height="1000" data-s="night" role="img" aria-label="Closed charging case on a ledge with city lights behind"></canvas><figcaption><h3>After hours</h3><p>Back in the case, back in your pocket.</p></figcaption></figure>
+ </div>
+</div></section>
+
+<section class="chapter right" id="specs" data-k="spec"><div class="copy"><span class="eyebrow">Specifications</span><h2>Ovae One</h2>
+ <table><tbody>
+ <tr><th scope="row">Case size (W × H × D)</th><td>64 × 50 × 34 mm</td></tr>
+ <tr><th scope="row">Earbud height</th><td>34 mm</td></tr>
+ <tr><th scope="row">Finish</th><td>Matte white, mint green, dark gray</td></tr>
+ <tr><th scope="row">Ear tips</th><td>Silicone</td></tr>
+ <tr><th scope="row">Charging</th><td>USB-C; two contacts per earbud</td></tr>
+ <tr><th scope="row">Battery</th><td><span class="s">8 h earbuds, 32 h with case</span></td></tr>
+ <tr><th scope="row">Driver</th><td><span class="s">11 mm dynamic</span></td></tr>
+ <tr><th scope="row">Bluetooth</th><td><span class="s">5.4, AAC and SBC</span></td></tr>
+ <tr><th scope="row">Resistance</th><td><span class="s">IPX4 earbuds</span></td></tr>
+ <tr><th scope="row">Weight</th><td><span class="s">4.8 g per earbud, 46 g case</span></td></tr>
+ </tbody></table>
+ <p style="font-size:12px"><span class="s"></span> Sample figure for layout. Not a tested specification.</p></div></section>
+
+<section class="chapter" id="finish" data-k="finish">
+ <div class="copy"><span class="eyebrow">Finishes</span><h2>Pick your stone.</h2></div>
+ <div class="copy"><div class="names" id="names"></div><a class="pill" href="#hero">Back to the top</a></div>
+</section>
+</main>
+
+<footer><div class="wrap" style="gap:0">
+ <div class="cols">
+  <div><span class="logo">OVAE</span><p style="margin-top:14px">Quiet objects for loud days.</p></div>
+  <div><h3>Explore</h3><ul><li><a href="#highlights">Highlights</a></li><li><a href="#features">Features</a></li><li><a href="#technology">Technology</a></li></ul></div>
+  <div><h3>Ovae One</h3><ul><li><a href="#life">In life</a></li><li><a href="#specs">Specifications</a></li><li><a href="#finish">Finishes</a></li></ul></div>
+ </div>
+ <div class="fine">Concept website. Ovae is a placeholder brand and Ovae One is not on sale. Values marked ° are sample figures.</div>
+</div></footer>
+
+<div id="dock" role="toolbar" aria-label="3D model controls">
+ <div class="grp" id="colors" role="group" aria-label="Color"></div>
+ <div class="grp acts"><button id="lid">Open lid</button><button id="bl">Remove left</button><button id="br">Remove right</button></div>
+ <div class="grp views" id="views"><button data-v="front">Front</button><button data-v="top">Inside</button><button data-v="under">USB-C</button><button data-v="bud">Detail</button></div>
+ <div class="grp"><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button><button id="more" aria-pressed="false">Views</button></div>
+</div>
+<script src="js/model-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
